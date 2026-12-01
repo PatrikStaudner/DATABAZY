@@ -1,0 +1,17 @@
+﻿GitHub repozitar (vetva week-10):
+https://github.com/PatrikStaudner/DATABAZY/tree/week-10/seminar%2010%20-%20zadanie%201d
+
+1. Graf 1 - Celkove trzby podla kategorii produktov (graf 1.png)
+SQL prikaz:
+SELECT category_name, total_revenue FROM dbt_reporting.rpt_sales_by_category;
+Interpretacia: Stlpcovy graf zobrazuje celkove trzby podla 8 kategorii produktov zo schemy snehovej vlocky. Najvynosnejsou kategoriou su Beverages (takmer 100 000), nasledovane Dairy Products (priblizne 70 000). Najslabsie predaje maju Produce a Grains/Cereals (okolo 22 000 - 23 000).
+
+2. Graf 2 - Mesacny vyvoj celkovych trzieb (graf 2.png)
+SQL prikaz:
+SELECT year_month, total_revenue FROM dbt_reporting.rpt_sales_by_month;
+Interpretacia: Ciarovy graf sleduje vyvoj trzieb v case po jednotlivych mesiacoch (dim_date) a poukazuje na sezonne vykyvy v objeme objednavok pocas sledovaneho obdobia.
+
+3. Graf 3 - Top 10 krajin podla celkovych trzieb (graf 3.png)
+SQL prikaz:
+SELECT country, total_revenue FROM dbt_reporting.rpt_top_countries_by_revenue;
+Interpretacia: Graf porovnava 10 najvyznamnejsich trhov podla celkovej hodnoty objednavok (dim_customers) a ukazuje, ktore krajiny generuju rozhodujucu cast prijmov spolocnosti Northwind.
