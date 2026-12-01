@@ -1,0 +1,1 @@
+SELECT d.year_month, COUNT(DISTINCT f.order_id) AS order_count, ROUND(SUM(f.total_amount), 2) AS total_revenue FROM {{ ref('fact_orders') }} f JOIN {{ ref('dim_date') }} d ON f.date_id = d.date_id GROUP BY d.year_month ORDER BY d.year_month

@@ -1,0 +1,1 @@
+SELECT employee_id, first_name, last_name, full_name, birth_date FROM "northwind_dbt"."dbt_silver"."stg_employees"

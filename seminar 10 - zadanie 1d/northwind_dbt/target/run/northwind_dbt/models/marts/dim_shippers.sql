@@ -1,0 +1,13 @@
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."dim_shippers__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT shipper_id, shipper_name, phone FROM "northwind_dbt"."dbt_silver"."stg_shippers"
+  );
+  
