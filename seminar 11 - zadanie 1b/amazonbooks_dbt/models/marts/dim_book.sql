@@ -1,0 +1,9 @@
+{{ config(indexes=[{'columns': ['isbn'], 'unique': True}]) }}
+
+SELECT
+    isbn,
+    title,
+    author,
+    release_year,
+    publisher
+FROM {{ ref('stg_books') }}
